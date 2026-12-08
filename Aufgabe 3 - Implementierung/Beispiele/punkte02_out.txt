@@ -1,0 +1,5 @@
+Runde 3 ist bei folgendem Spielverlauf unwichtig:
+Runde 1: VERLOREN
+Runde 2: GEWONNEN
+
+Zudem gibt es auch wenigstens eine Runde, die bei jedem möglichen Spielverlauf unwichtig ist (z.B. Runde 3).

@@ -1,0 +1,4 @@
+Runde 2 ist bei folgendem Spielverlauf unwichtig:
+Runde 1: VERLOREN
+
+Es gibt jedoch keine Runde, die bei jedem möglichen Spielverlauf unwichtig ist.

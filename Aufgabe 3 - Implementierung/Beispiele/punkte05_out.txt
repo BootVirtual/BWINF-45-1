@@ -1,0 +1,12 @@
+Runde 10 ist bei folgendem Spielverlauf unwichtig:
+Runde 1: VERLOREN
+Runde 2: VERLOREN
+Runde 3: VERLOREN
+Runde 4: VERLOREN
+Runde 5: VERLOREN
+Runde 6: VERLOREN
+Runde 7: VERLOREN
+Runde 8: VERLOREN
+Runde 9: VERLOREN
+
+Es gibt jedoch keine Runde, die bei jedem möglichen Spielverlauf unwichtig ist.

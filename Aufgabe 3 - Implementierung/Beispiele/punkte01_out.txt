@@ -1,0 +1,6 @@
+Runde 4 ist bei folgendem Spielverlauf unwichtig:
+Runde 1: VERLOREN
+Runde 2: GEWONNEN
+Runde 3: VERLOREN
+
+Es gibt jedoch keine Runde, die bei jedem möglichen Spielverlauf unwichtig ist.
